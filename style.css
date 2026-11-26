@@ -1,0 +1,1679 @@
+/* =========================================================
+   SMART STUDENT · ENSINO PRIMÁRIO (css/style.css)
+========================================================= */
+
+/* RESET E BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FAF7FC;
+    color: #34303E;
+    min-height: 100vh;
+}
+
+/* CONTENTOR PRINCIPAL */
+.app {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 50px;
+}
+
+/* CABEÇALHO */
+.topo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.logo {
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #DCD0F0, #DCEAF8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #76618F;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(120, 100, 150, 0.10);
+}
+
+.marca h1 {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #76618F;
+}
+
+.marca p {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #9690A2;
+}
+
+.conteudo {
+    width: 100%;
+}
+
+/* ETIQUETA COMUM */
+.etiqueta {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.75);
+    padding: 10px 16px;
+    border-radius: 30px;
+    color: #81709D;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+/* ANIMAÇÃO */
+@keyframes entrada {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 25px;
+    font-size: 12px;
+    color: #A39AAF;
+}
+
+/* =========================================================
+   1. PÁGINA INICIAL (index.html)
+========================================================= */
+.boas-vindas {
+    position: relative;
+    overflow: hidden;
+    border-radius: 30px;
+    padding: 65px 60px;
+    background: linear-gradient(135deg, #DCEAF8, #E8E0F5, #F3DCEB);
+    border: 1px solid #EEE6F5;
+    box-shadow: 0 12px 35px rgba(150, 130, 180, 0.08);
+    animation: entrada 0.8s ease;
+}
+
+.boas-vindas h2 {
+    font-size: 40px;
+    margin-top: 28px;
+    margin-bottom: 18px;
+    color: #514563;
+}
+
+.descricao {
+    max-width: 520px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #777087;
+}
+
+.cartao-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    max-width: 440px;
+    margin-top: 35px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+}
+
+.icone {
+    width: 55px;
+    height: 55px;
+    border-radius: 16px;
+    background: #F3DCEB;
+    color: #A47F9E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+}
+
+.cartao-info h3 {
+    font-size: 16px;
+    color: #625471;
+}
+
+.cartao-info p {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #968BA5;
+}
+
+.botao-comecar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 300px;
+    padding: 18px 22px;
+    margin-top: 32px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #D0C1E8, #C6DDED);
+    color: #5B5272;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.botao-comecar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(130, 110, 165, 0.15);
+}
+
+.botao-comecar span {
+    font-size: 22px;
+}
+
+/* =========================================================
+   2. PAINEL PRINCIPAL (painel.html)
+========================================================= */
+.painel-boas-vindas {
+    background: linear-gradient(135deg, #E8E0F5, #DCEAF8, #FAF7FC);
+    padding: 40px;
+    border-radius: 26px;
+    border: 1px solid #EEE7F5;
+    margin-bottom: 30px;
+    animation: entrada 0.7s ease;
+}
+
+.painel-boas-vindas h2 {
+    font-size: 32px;
+    color: #514563;
+    margin-top: 22px;
+    margin-bottom: 12px;
+}
+
+.painel-boas-vindas p {
+    font-size: 15px;
+    color: #777087;
+    line-height: 1.7;
+}
+
+.menu-principal {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.menu-card {
+    position: relative;
+    padding: 28px;
+    border-radius: 23px;
+    min-height: 220px;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.card-presencas {
+    background: #E8E0F5;
+}
+
+.card-turmas {
+    background: #F3DCEB;
+}
+
+.card-relatorios {
+    background: #DCEAF8;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(120, 100, 150, 0.10);
+}
+
+.menu-icone {
+    width: 55px;
+    height: 55px;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.65);
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.menu-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #514563;
+}
+
+.menu-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #777087;
+    max-width: 250px;
+}
+
+.card-seta {
+    position: absolute;
+    right: 25px;
+    bottom: 22px;
+    font-size: 23px;
+    color: #88799F;
+    transition: 0.3s;
+}
+
+.menu-card:hover .card-seta {
+    transform: translateX(5px);
+}
+
+.turmas-resumo {
+    background: #FFFFFF;
+    padding: 30px;
+    border-radius: 24px;
+    border: 1px solid #EEE8F3;
+    box-shadow: 0 8px 25px rgba(140, 120, 160, 0.04);
+}
+
+.titulo-turmas {
+    margin-bottom: 25px;
+}
+
+.titulo-turmas h3 {
+    font-size: 21px;
+    color: #514563;
+}
+
+.titulo-turmas p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #968BA5;
+}
+
+.lista-turmas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.turma-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border-radius: 18px;
+    background: #FAF7FC;
+    border: 1px solid #F0EAF5;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.turma-item:hover {
+    background: #F4EFF9;
+    transform: translateY(-2px);
+}
+
+.turma-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.eletr {
+    background: #E8E0F5;
+    color: #76618F;
+}
+
+.info {
+    background: #DCEAF8;
+    color: #607B98;
+}
+
+.constr {
+    background: #F3DCEB;
+    color: #A47F9E;
+}
+
+.mec {
+    background: #F5E8C9;
+    color: #A28A58;
+}
+
+.turma-dados h4 {
+    color: #625471;
+    font-size: 15px;
+}
+
+.turma-dados p {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #968BA5;
+}
+
+.turma-flecha {
+    margin-left: auto;
+    color: #A69AB5;
+    font-size: 20px;
+}
+
+/* =========================================================
+   3. NAVEGAÇÃO ENTRE PÁGINAS
+========================================================= */
+.navegacao-paginas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.navegacao-paginas a {
+    text-decoration: none;
+    color: #817493;
+    background: #FFFFFF;
+    border: 1px solid #EEE8F3;
+    padding: 11px 17px;
+    border-radius: 12px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.navegacao-paginas a:hover {
+    background: #E8E0F5;
+    transform: translateY(-2px);
+}
+
+.navegacao-paginas .link-ativo {
+    background: #E8E0F5;
+    color: #76618F;
+    font-weight: bold;
+}
+
+/* =========================================================
+   4. PÁGINA DE PRESENÇAS (presencas.html)
+========================================================= */
+.pagina-presencas {
+    padding: 25px 0 40px;
+}
+
+.cabecalho-presencas {
+    padding: 35px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #E8E0F5, #DCEAF8, #FAF7FC);
+    border: 1px solid #EEE7F5;
+    margin-bottom: 25px;
+    animation: entrada 0.7s ease;
+}
+
+.cabecalho-presencas h2 {
+    color: #514563;
+    font-size: 30px;
+    margin: 18px 0 10px;
+}
+
+.cabecalho-presencas p {
+    color: #777087;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.config-presencas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    background: #FFFFFF;
+    padding: 25px;
+    border: 1px solid #EEE8F3;
+    border-radius: 23px;
+    margin-bottom: 25px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campo label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #625471;
+}
+
+.campo select,
+.campo input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E8E0F0;
+    border-radius: 12px;
+    background: #FAF7FC;
+    color: #625471;
+    outline: none;
+    font-size: 13px;
+}
+
+.campo select:focus,
+.campo input:focus {
+    border-color: #BBA9D8;
+}
+
+.lista-presencas {
+    background: #FFFFFF;
+    border: 1px solid #EEE8F3;
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 8px 25px rgba(140, 120, 160, 0.04);
+}
+
+.titulo-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.titulo-lista h3 {
+    color: #514563;
+    font-size: 21px;
+}
+
+.titulo-lista p {
+    color: #968BA5;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.contador-alunos {
+    background: #E8E0F5;
+    color: #76618F;
+    border-radius: 14px;
+    padding: 12px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.contador-alunos span {
+    font-size: 11px;
+}
+
+.contador-alunos strong {
+    font-size: 20px;
+}
+
+.linha-cabecalho {
+    display: grid;
+    grid-template-columns: 60px 1fr 130px;
+    align-items: center;
+    padding: 14px 18px;
+    background: #FAF7FC;
+    color: #968BA5;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 12px;
+}
+
+.aluno-linha {
+    display: grid;
+    grid-template-columns: 60px 1fr 130px;
+    align-items: center;
+    padding: 17px 18px;
+    border-bottom: 1px solid #F0EAF5;
+    transition: 0.3s;
+}
+
+.aluno-linha:hover {
+    background: #FCFAFE;
+}
+
+.numero-aluno {
+    color: #A69AB5;
+    font-size: 13px;
+}
+
+.aluno-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.aluno-info strong {
+    color: #625471;
+    font-size: 14px;
+}
+
+.aluno-info small {
+    color: #A49AAF;
+    font-size: 11px;
+}
+
+.marcacao {
+    display: flex;
+    gap: 10px;
+}
+
+.marcacao button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.btn-presente {
+    background: #E1F0E8;
+    color: #67947B;
+}
+
+.btn-falta {
+    background: #F5E1E9;
+    color: #B27F99;
+}
+
+.marcacao button:hover {
+    transform: scale(1.06);
+}
+
+.resumo-presencas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 28px;
+}
+
+.resumo-item {
+    padding: 18px;
+    border-radius: 16px;
+    background: #FAF7FC;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resumo-item span {
+    color: #968BA5;
+    font-size: 12px;
+}
+
+.resumo-item strong {
+    color: #625471;
+    font-size: 23px;
+}
+
+.guardar-presencas {
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #D0C1E8, #C6DDED);
+    color: #5B5272;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.guardar-presencas:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(130, 110, 165, 0.15);
+}
+
+/* =========================================================
+   5. PÁGINA DE DISCIPLINAS (disciplinas.html)
+========================================================= */
+.pagina-turmas {
+    padding: 25px 0 40px;
+}
+
+.cabecalho-turmas {
+    background: linear-gradient(135deg, #E8E0F5, #DCEAF8, #FAF7FC);
+    padding: 35px;
+    border-radius: 25px;
+    border: 1px solid #EEE7F5;
+    margin-bottom: 25px;
+}
+
+.cabecalho-turmas h2 {
+    font-size: 30px;
+    color: #514563;
+    margin: 18px 0 10px;
+}
+
+.cabecalho-turmas p {
+    color: #777087;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.secao-turmas,
+.alunos-secao {
+    background: #FFFFFF;
+    border: 1px solid #EEE8F3;
+    border-radius: 24px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(140, 120, 160, 0.04);
+}
+
+.titulo-secao {
+    margin-bottom: 25px;
+}
+
+.titulo-secao h3 {
+    color: #514563;
+    font-size: 21px;
+}
+
+.titulo-secao p {
+    color: #968BA5;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.formulario-aluno {
+    background: #FAF7FC;
+    border: 1px solid #EEE8F3;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 28px;
+}
+
+.campos-aluno {
+    display: grid;
+    grid-template-columns: 1.5fr 0.7fr 1fr;
+    gap: 18px;
+}
+
+.campo-aluno {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.campo-aluno label {
+    color: #625471;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.campo-aluno input,
+.campo-aluno select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #E8E0F0;
+    border-radius: 12px;
+    background: #FFFFFF;
+    color: #625471;
+    outline: none;
+    font-size: 13px;
+}
+
+.campo-aluno input:focus,
+.campo-aluno select:focus {
+    border-color: #BBA9D8;
+}
+
+.botao-cadastrar-aluno {
+    width: 100%;
+    padding: 15px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #D0C1E8, #C6DDED);
+    color: #5B5272;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-cadastrar-aluno:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(130, 110, 165, 0.12);
+}
+
+.turmas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+}
+
+.turma-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 18px;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    transition: 0.3s;
+}
+
+.turma-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(120, 100, 150, 0.10);
+}
+
+.turma-electronica {
+    background: #E8E0F5;
+}
+
+.turma-informatica {
+    background: #DCEAF8;
+}
+
+.turma-construcao {
+    background: #F3DCEB;
+}
+
+.turma-mecanica {
+    background: #F5E8C9;
+}
+
+.turma-icone {
+    min-width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.65);
+    color: #76618F;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.turma-texto h4 {
+    color: #625471;
+    font-size: 15px;
+}
+
+.turma-texto p {
+    color: #968BA5;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.turma-seta {
+    margin-left: auto;
+    font-size: 21px;
+    color: #A69AB5;
+}
+
+.pesquisa-alunos {
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.pesquisa-alunos input,
+.pesquisa-alunos select {
+    padding: 14px;
+    border: 1px solid #E8E0F0;
+    border-radius: 12px;
+    background: #FAF7FC;
+    color: #625471;
+    outline: none;
+    font-size: 13px;
+}
+
+.pesquisa-alunos input:focus,
+.pesquisa-alunos select:focus {
+    border-color: #BBA9D8;
+}
+
+.lista-alunos {
+    border: 1px solid #F0EAF5;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.lista-alunos-cabecalho,
+.aluno-registo {
+    display: grid;
+    grid-template-columns: 60px 1fr 180px;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+}
+
+.lista-alunos-cabecalho {
+    background: #FAF7FC;
+    color: #968BA5;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.aluno-registo {
+    border-top: 1px solid #F0EAF5;
+    color: #625471;
+    font-size: 13px;
+    transition: background 0.2s;
+}
+
+.aluno-registo:hover {
+    background: #FCFAFE;
+}
+
+.aluno-registo strong {
+    font-weight: normal;
+}
+
+.aluno-registo strong:hover {
+    color: #B2527A;
+    text-decoration: underline;
+}
+
+.adicionar-aluno {
+    margin-top: 22px;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #D0C1E8, #C6DDED);
+    color: #5B5272;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.adicionar-aluno:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(130, 110, 165, 0.15);
+}
+
+/* =========================================================
+   6. PÁGINA DE RELATÓRIOS GERAIS (relatorio.html)
+========================================================= */
+.pagina-relatorios {
+    padding: 25px 0 40px;
+}
+
+.cabecalho-relatorios {
+    background: linear-gradient(135deg, #E8E0F5, #DCEAF8, #FAF7FC);
+    padding: 35px;
+    border-radius: 25px;
+    border: 1px solid #EEE7F5;
+    margin-bottom: 25px;
+}
+
+.cabecalho-relatorios h2 {
+    color: #514563;
+    font-size: 30px;
+    margin: 18px 0 10px;
+}
+
+.cabecalho-relatorios p {
+    color: #777087;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.filtros-relatorios {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    background: #FFFFFF;
+    border: 1px solid #EEE8F3;
+    border-radius: 22px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.indicadores-relatorios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.indicador-card {
+    padding: 23px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    transition: 0.3s;
+}
+
+.indicador-card:hover {
+    transform: translateY(-3px);
+}
+
+.indicador-alunos {
+    background: #E8E0F5;
+}
+
+.indicador-aulas {
+    background: #DCEAF8;
+}
+
+.indicador-presencas {
+    background: #E1F0E8;
+}
+
+.indicador-faltas {
+    background: #F3DCEB;
+}
+
+.indicador-icone {
+    display: flex;
+    width: 45px;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.7);
+    font-size: 20px;
+    margin-bottom: 17px;
+}
+
+.indicador-card p {
+    color: #777087;
+    font-size: 12px;
+}
+
+.indicador-card h3 {
+    font-size: 27px;
+    color: #514563;
+    margin: 8px 0;
+}
+
+.indicador-card small {
+    color: #968BA5;
+    font-size: 11px;
+}
+
+.assiduidade-geral {
+    padding: 28px;
+    border-radius: 23px;
+    background: #FFFFFF;
+    border: 1px solid #EEE8F3;
+    margin-bottom: 25px;
+}
+
+.assiduidade-texto {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.assiduidade-texto h3 {
+    color: #514563;
+    font-size: 20px;
+    margin: 12px 0 8px;
+}
+
+.assiduidade-texto p {
+    color: #968BA5;
+    font-size: 13px;
+}
+
+.percentagem-assiduidade {
+    font-size: 32px;
+    font-weight: bold;
+    color: #76618F;
+}
+
+.barra-assiduidade {
+    height: 13px;
+    background: #F0EAF5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progresso-assiduidade {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #D0C1E8, #C6DDED);
+    border-radius: 20px;
+    transition: width 0.35s ease;
+}
+
+.resumo-turma-relatorio,
+.historico-relatorios {
+    padding: 28px;
+    background: #FFFFFF;
+    border: 1px solid #EEE8F3;
+    border-radius: 23px;
+    margin-bottom: 25px;
+}
+
+.relatorio-turma-linha {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 70px;
+    align-items: center;
+    gap: 12px;
+    padding: 19px 15px;
+    border-bottom: 1px solid #F0EAF5;
+    color: #817493;
+    font-size: 12px;
+}
+
+.relatorio-turma-linha:last-child {
+    border-bottom: none;
+}
+
+.relatorio-turma-linha > strong:last-child {
+    color: #625471;
+    text-align: right;
+    font-size: 14px;
+}
+
+.relatorio-turma-nome {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #625471;
+}
+
+.relatorio-cor {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.cor-electronica {
+    background: #C6B4E2;
+}
+
+.cor-informatica {
+    background: #BBD6ED;
+}
+
+.cor-construcao {
+    background: #E7C5D9;
+}
+
+.cor-mecanica {
+    background: #E9D6A9;
+}
+
+.historico-vazio {
+    padding: 35px 20px;
+    text-align: center;
+    background: #FAF7FC;
+    border-radius: 18px;
+}
+
+.historico-icone {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.historico-vazio h4 {
+    color: #625471;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.historico-vazio p {
+    color: #968BA5;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   7. RELATÓRIOS INDIVIDUAIS (relatorios-individuais.html)
+========================================================= */
+.pagina-individual {
+    min-height: 100vh;
+    background: #171923;
+    color: #f1f0f7;
+    padding: 30px;
+}
+
+.cabecalho-individual {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 30px;
+    background: #222532;
+    border: 1px solid #323647;
+    border-radius: 18px;
+}
+
+.marca-individual {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.marca-individual .logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #8b7cf6, #648cf0);
+    color: #FFFFFF;
+    font-size: 23px;
+}
+
+.marca-individual h1 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.marca-individual p {
+    color: #a5a5b5;
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+
+.voltar-individual {
+    text-decoration: none;
+    color: #d0c8ff;
+    background: #303347;
+    padding: 12px 18px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.voltar-individual:hover {
+    background: #484464;
+    transform: translateY(-2px);
+}
+
+.conteudo-individual {
+    max-width: 1100px;
+    width: 100%;
+    margin: 45px auto;
+}
+
+.introducao-individual {
+    margin-bottom: 40px;
+}
+
+.etiqueta-individual {
+    color: #a99aff;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.introducao-individual h2 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.introducao-individual p {
+    color: #a5a5b5;
+    font-size: 15px;
+}
+
+.turmas-individuais h3 {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.lista-turmas-individuais {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card-turma-individual {
+    width: 100%;
+    min-height: 105px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    background: linear-gradient(145deg, #222532, #252839);
+    border: 1px solid #323647;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: transform 0.25s, border 0.25s, box-shadow 0.25s;
+}
+
+.card-turma-individual:hover {
+    transform: translateY(-4px);
+    border-color: #8b7cf6;
+    box-shadow: 0 8px 25px rgba(139, 124, 246, 0.10);
+}
+
+.icone-turma {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    background: #343149;
+    color: #b9acff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card-turma-individual h4 {
+    margin: 0 0 7px;
+    font-size: 16px;
+}
+
+.card-turma-individual p {
+    margin: 0;
+    color: #a5a5b5;
+    font-size: 13px;
+}
+
+.seta {
+    margin-left: auto;
+    font-size: 23px;
+    color: #8b7cf6;
+}
+
+.alunos-turma-individual {
+    margin-top: 35px;
+    padding: 25px;
+    background: #222532;
+    border: 1px solid #323647;
+    border-radius: 18px;
+}
+
+.cabecalho-lista-alunos {
+    margin-bottom: 20px;
+}
+
+.lista-alunos-individual {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.aluno-card-individual {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background: #292c3c;
+    border: 1px solid #383b50;
+    border-radius: 16px;
+    transition: 0.25s;
+}
+
+.aluno-card-individual:hover {
+    border-color: #8b7cf6;
+    transform: translateY(-2px);
+}
+
+.aluno-avatar-individual {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #343149;
+    color: #b9acff;
+    border-radius: 14px;
+    font-weight: bold;
+}
+
+.dados-aluno-individual h3 {
+    margin: 0 0 5px;
+    color: #f1f0f7;
+}
+
+.dados-aluno-individual p {
+    margin: 0;
+    color: #a5a5b5;
+    font-size: 13px;
+}
+
+.mensagem-sem-alunos {
+    color: #a5a5b5;
+    padding: 20px;
+}
+
+/* FICHA INDIVIDUAL */
+.ficha-aluno-individual {
+    margin-top: 25px;
+    padding: 28px;
+    background: #222532;
+    border: 1px solid #323647;
+    border-radius: 22px;
+}
+
+.ficha-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #36394b;
+}
+
+.ficha-avatar {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #8b7cf6, #648cf0);
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.ficha-cabecalho h2 {
+    margin: 10px 0;
+    color: #f1f0f7;
+}
+
+.ficha-cabecalho p {
+    color: #a5a5b5;
+    margin: 0;
+}
+
+.ficha-indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.indicador-individual {
+    padding: 22px;
+    border-radius: 17px;
+    background: #292c3c;
+    border: 1px solid #383b50;
+}
+
+.indicador-individual span {
+    color: #a5a5b5;
+    font-size: 13px;
+}
+
+.indicador-individual h3 {
+    font-size: 27px;
+    margin: 12px 0 0;
+    color: #b9acff;
+}
+
+.historico-individual {
+    margin-top: 35px;
+}
+
+.historico-individual h3 {
+    color: #f1f0f7;
+    margin-bottom: 20px;
+}
+
+#lista-historico-individual {
+    color: #a5a5b5;
+}
+
+.linha-historico-individual {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 20px;
+    background: #292c3c;
+    border: 1px solid #383b50;
+    border-radius: 14px;
+    margin-bottom: 12px;
+}
+
+.linha-historico-individual strong {
+    color: #f1f0f7;
+}
+
+.linha-historico-individual p {
+    color: #a5a5b5;
+    font-size: 13px;
+    margin: 6px 0 0;
+}
+
+.estado-presente,
+.estado-falta {
+    padding: 8px 13px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.estado-presente {
+    background: #233c35;
+    color: #8bd5b0;
+}
+
+.estado-falta {
+    background: #452b38;
+    color: #e5a9d2;
+}
+
+/* =========================================================
+   8. RESPONSIVIDADE
+========================================================= */
+@media (max-width: 900px) {
+    .indicadores-relatorios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .relatorio-turma-linha {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 850px) {
+    .menu-principal {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-relatorios {
+        grid-column: span 2;
+    }
+
+    .config-presencas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ficha-indicadores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .cabecalho-turmas {
+        padding: 25px 20px;
+    }
+
+    .cabecalho-turmas h2 {
+        font-size: 25px;
+    }
+
+    .secao-turmas,
+    .alunos-secao {
+        padding: 20px;
+    }
+
+    .turmas-grid,
+    .campos-aluno,
+    .pesquisa-alunos,
+    .lista-turmas-individuais {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-alunos-cabecalho,
+    .aluno-registo {
+        grid-template-columns: 35px 1fr 100px;
+        padding: 13px 10px;
+        font-size: 12px;
+    }
+
+    .navegacao-paginas {
+        gap: 8px;
+    }
+
+    .navegacao-paginas a {
+        padding: 10px 12px;
+    }
+
+    .pagina-individual {
+        padding: 15px;
+    }
+
+    .cabecalho-individual {
+        padding: 18px;
+    }
+
+    .introducao-individual h2 {
+        font-size: 27px;
+    }
+
+    .voltar-individual {
+        padding: 10px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 650px) {
+    .app {
+        padding: 22px 17px;
+    }
+
+    .topo {
+        margin-bottom: 28px;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+        border-radius: 15px;
+    }
+
+    .marca h1 {
+        font-size: 17px;
+    }
+
+    .boas-vindas {
+        padding: 35px 23px;
+        border-radius: 24px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .descricao {
+        font-size: 14px;
+    }
+
+    .cartao-info {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .painel-boas-vindas {
+        padding: 28px 22px;
+        border-radius: 22px;
+    }
+
+    .painel-boas-vindas h2 {
+        font-size: 26px;
+    }
+
+    .menu-principal {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card-relatorios {
+        grid-column: auto;
+    }
+
+    .menu-card {
+        min-height: 190px;
+        padding: 23px;
+    }
+
+    .turmas-resumo,
+    .lista-presencas,
+    .assiduidade-geral,
+    .resumo-turma-relatorio,
+    .historico-relatorios {
+        padding: 20px;
+    }
+
+    .lista-turmas,
+    .config-presencas,
+    .resumo-presencas,
+    .filtros-relatorios {
+        grid-template-columns: 1fr;
+    }
+
+    .linha-cabecalho,
+    .aluno-linha {
+        grid-template-columns: 35px 1fr 95px;
+        padding: 13px 8px;
+    }
+
+    .marcacao {
+        gap: 6px;
+    }
+
+    .marcacao button {
+        width: 35px;
+        height: 35px;
+    }
+
+    .assiduidade-texto {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 500px) {
+    .ficha-aluno-individual {
+        padding: 18px;
+    }
+
+    .ficha-cabecalho {
+        align-items: flex-start;
+    }
+
+    .ficha-avatar {
+        width: 55px;
+        height: 55px;
+    }
+
+    .ficha-indicadores {
+        grid-template-columns: 1fr;
+    }
+
+    .linha-historico-individual {
+        padding: 14px;
+    }
+}

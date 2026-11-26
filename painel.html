@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART STUDENT | Painel</title>
+        <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#76618F">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app painel-app">
+        <header class="topo">
+            <div class="logo">S</div>
+            <div class="marca">
+                <h1>SMART STUDENT</h1>
+                <p>Ensino primário · Gestão escolar</p>
+            </div>
+        </header>
+
+        <main class="conteudo">
+            <section class="painel-boas-vindas">
+                <span class="etiqueta">PAINEL PRINCIPAL</span>
+                <h2>Visão geral</h2>
+                <p>Escolha uma área para gerir alunos, registar presenças ou analisar relatórios.</p>
+            </section>
+
+            <section class="menu-principal">
+                <a href="presencas.html" class="menu-card card-presencas">
+                    <div class="menu-icone">📋</div>
+                    <h3>Presenças</h3>
+                    <p>Marque presenças e faltas por disciplina, data e período.</p>
+                    <span class="card-seta">→</span>
+                </a>
+
+                <a href="disciplinas.html" class="menu-card card-turmas">
+                    <div class="menu-icone">📚</div>
+                    <h3>Disciplinas</h3>
+                    <p>Consulte as disciplinas e adicione ou remova alunos.</p>
+                    <span class="card-seta">→</span>
+                </a>
+
+                <a href="relatorio.html" class="menu-card card-relatorios">
+                    <div class="menu-icone">📊</div>
+                    <h3>Relatórios</h3>
+                    <p>Veja estatísticas gerais e fichas individuais por aluno.</p>
+                    <span class="card-seta">→</span>
+                </a>
+            </section>
+
+            <section class="turmas-resumo">
+                <div class="titulo-turmas">
+                    <div>
+                        <h3>Disciplinas</h3>
+                        <p>Clique numa disciplina para abrir o registo de presenças.</p>
+                    </div>
+                </div>
+
+                <div class="lista-turmas">
+                    <div class="turma-item" data-disciplina="Língua Portuguesa">
+                        <div class="turma-icon eletr">P</div>
+                        <div class="turma-dados">
+                            <h4>Língua Portuguesa</h4>
+                            <p>Disciplina · Ensino primário</p>
+                        </div>
+                        <span class="turma-flecha">→</span>
+                    </div>
+
+                    <div class="turma-item" data-disciplina="Matemática">
+                        <div class="turma-icon info">M</div>
+                        <div class="turma-dados">
+                            <h4>Matemática</h4>
+                            <p>Disciplina · Ensino primário</p>
+                        </div>
+                        <span class="turma-flecha">→</span>
+                    </div>
+
+                    <div class="turma-item" data-disciplina="Estudo do Meio">
+                        <div class="turma-icon constr">E</div>
+                        <div class="turma-dados">
+                            <h4>Estudo do Meio</h4>
+                            <p>Disciplina · Ensino primário</p>
+                        </div>
+                        <span class="turma-flecha">→</span>
+                    </div>
+
+                    <div class="turma-item" data-disciplina="Expressões">
+                        <div class="turma-icon mec">X</div>
+                        <div class="turma-dados">
+                            <h4>Expressões</h4>
+                            <p>Disciplina · Ensino primário</p>
+                        </div>
+                        <span class="turma-flecha">→</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            SMART STUDENT · Ensino primário
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

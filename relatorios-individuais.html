@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios Individuais | SMART STUDENT</title>
+        <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#76618F">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="pagina-individual">
+        <header class="cabecalho-individual">
+            <div class="marca-individual">
+                <span class="logo">S</span>
+                <div>
+                    <h1>SMART STUDENT</h1>
+                    <p>Relatórios individuais · Ensino primário</p>
+                </div>
+            </div>
+
+            <a href="relatorio.html" class="voltar-individual">Voltar aos relatórios</a>
+        </header>
+
+        <main class="conteudo-individual">
+            <section class="introducao-individual">
+                <span class="etiqueta-individual">ENSINO PRIMÁRIO</span>
+                <h2>Relatórios individuais</h2>
+                <p>Escolha uma disciplina para listar os alunos e abrir a ficha individual.</p>
+            </section>
+
+            <section class="turmas-individuais">
+                <h3>Disciplinas</h3>
+
+                <div class="lista-turmas-individuais">
+                    <div class="card-turma-individual" onclick="abrirTurmaIndividual('Língua Portuguesa')">
+                        <span class="icone-turma">P</span>
+                        <div>
+                            <h4>Língua Portuguesa</h4>
+                            <p>Ver alunos</p>
+                        </div>
+                        <span class="seta">→</span>
+                    </div>
+
+                    <div class="card-turma-individual" onclick="abrirTurmaIndividual('Matemática')">
+                        <span class="icone-turma">M</span>
+                        <div>
+                            <h4>Matemática</h4>
+                            <p>Ver alunos</p>
+                        </div>
+                        <span class="seta">→</span>
+                    </div>
+
+                    <div class="card-turma-individual" onclick="abrirTurmaIndividual('Estudo do Meio')">
+                        <span class="icone-turma">E</span>
+                        <div>
+                            <h4>Estudo do Meio</h4>
+                            <p>Ver alunos</p>
+                        </div>
+                        <span class="seta">→</span>
+                    </div>
+
+                    <div class="card-turma-individual" onclick="abrirTurmaIndividual('Expressões')">
+                        <span class="icone-turma">X</span>
+                        <div>
+                            <h4>Expressões</h4>
+                            <p>Ver alunos</p>
+                        </div>
+                        <span class="seta">→</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="alunos-turma-individual" class="alunos-turma-individual" style="display: none;"></section>
+            <section id="ficha-academica-individual" style="display: none;"></section>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

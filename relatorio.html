@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART STUDENT | Relatórios</title>
+        <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#76618F">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="topo">
+            <div class="logo">S</div>
+            <div class="marca">
+                <h1>SMART STUDENT</h1>
+                <p>Ensino primário · Gestão escolar</p>
+            </div>
+        </header>
+
+        <main class="pagina-relatorios">
+            <nav class="navegacao-paginas">
+                <a href="painel.html">Painel</a>
+                <a href="presencas.html">Presenças</a>
+                <a href="disciplinas.html">Disciplinas</a>
+                <a href="relatorio.html" class="link-ativo">Relatórios</a>
+                <a href="relatorios-individuais.html">Relatórios Individuais</a>
+            </nav>
+
+            <section class="cabecalho-relatorios">
+                <span class="etiqueta">RELATÓRIOS</span>
+                <h2>Assiduidade por disciplina</h2>
+                <p>Acompanhe os totais, a taxa geral de assiduidade e o histórico das aulas registadas.</p>
+            </section>
+
+            <section class="filtros-relatorios">
+                <div class="campo">
+                    <label for="relatorio-turma">Disciplina</label>
+                    <select id="relatorio-turma">
+                        <option value="">Todas as disciplinas</option>
+                        <option>Língua Portuguesa</option>
+                        <option>Matemática</option>
+                        <option>Estudo do Meio</option>
+                        <option>Expressões</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="relatorio-trimestre">Trimestre</label>
+                    <select id="relatorio-trimestre">
+                        <option value="">Todos os trimestres</option>
+                        <option>1.º Trimestre</option>
+                        <option>2.º Trimestre</option>
+                        <option>3.º Trimestre</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="indicadores-relatorios">
+                <div class="indicador-card indicador-alunos">
+                    <span class="indicador-icone">👥</span>
+                    <p>Alunos</p>
+                    <h3>00</h3>
+                    <small>Registados</small>
+                </div>
+
+                <div class="indicador-card indicador-aulas">
+                    <span class="indicador-icone">📚</span>
+                    <p>Aulas</p>
+                    <h3>00</h3>
+                    <small>Registadas</small>
+                </div>
+
+                <div class="indicador-card indicador-presencas">
+                    <span class="indicador-icone">✓</span>
+                    <p>Presenças</p>
+                    <h3>00</h3>
+                    <small>Total (V)</small>
+                </div>
+
+                <div class="indicador-card indicador-faltas">
+                    <span class="indicador-icone">✕</span>
+                    <p>Faltas</p>
+                    <h3>00</h3>
+                    <small>Total (F)</small>
+                </div>
+            </section>
+
+            <section class="assiduidade-geral">
+                <div class="assiduidade-texto">
+                    <div>
+                        <span class="etiqueta">ASSIDUIDADE</span>
+                        <h3>Taxa geral</h3>
+                        <p>Proporção de presenças sobre o total marcado.</p>
+                    </div>
+                    <div class="percentagem-assiduidade">00%</div>
+                </div>
+                <div class="barra-assiduidade">
+                    <div class="progresso-assiduidade"></div>
+                </div>
+            </section>
+
+            <section class="resumo-turma-relatorio">
+                <div class="titulo-secao">
+                    <div>
+                        <h3>Resumo por disciplina</h3>
+                        <p>Comparação entre as disciplinas do ensino primário.</p>
+                    </div>
+                </div>
+
+                <div class="relatorio-turma-linha" data-disciplina="Língua Portuguesa">
+                    <div class="relatorio-turma-nome">
+                        <span class="relatorio-cor cor-electronica"></span>
+                        <strong>Língua Portuguesa</strong>
+                    </div>
+                    <span>Presenças: 00</span>
+                    <span>Faltas: 00</span>
+                    <strong>00%</strong>
+                </div>
+
+                <div class="relatorio-turma-linha" data-disciplina="Matemática">
+                    <div class="relatorio-turma-nome">
+                        <span class="relatorio-cor cor-informatica"></span>
+                        <strong>Matemática</strong>
+                    </div>
+                    <span>Presenças: 00</span>
+                    <span>Faltas: 00</span>
+                    <strong>00%</strong>
+                </div>
+
+                <div class="relatorio-turma-linha" data-disciplina="Estudo do Meio">
+                    <div class="relatorio-turma-nome">
+                        <span class="relatorio-cor cor-construcao"></span>
+                        <strong>Estudo do Meio</strong>
+                    </div>
+                    <span>Presenças: 00</span>
+                    <span>Faltas: 00</span>
+                    <strong>00%</strong>
+                </div>
+
+                <div class="relatorio-turma-linha" data-disciplina="Expressões">
+                    <div class="relatorio-turma-nome">
+                        <span class="relatorio-cor cor-mecanica"></span>
+                        <strong>Expressões</strong>
+                    </div>
+                    <span>Presenças: 00</span>
+                    <span>Faltas: 00</span>
+                    <strong>00%</strong>
+                </div>
+            </section>
+
+            <section class="historico-relatorios">
+                <div class="titulo-secao">
+                    <div>
+                        <h3>Histórico de aulas</h3>
+                        <p>Registos guardados na aplicação.</p>
+                    </div>
+                </div>
+
+                <div class="historico-vazio">
+                    <div class="historico-icone">📄</div>
+                    <h4>Sem registos disponíveis</h4>
+                    <p>As aulas guardadas em Presenças aparecerão aqui.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            SMART STUDENT · Ensino primário
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

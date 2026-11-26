@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART STUDENT | Presenças</title>
+        <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#76618F">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="topo">
+            <div class="logo">S</div>
+            <div class="marca">
+                <h1>SMART STUDENT</h1>
+                <p>Ensino primário · Gestão escolar</p>
+            </div>
+        </header>
+
+        <main class="pagina-presencas">
+            <nav class="navegacao-paginas">
+                <a href="painel.html">Painel</a>
+                <a href="presencas.html" class="link-ativo">Presenças</a>
+                <a href="disciplinas.html">Disciplinas</a>
+                <a href="relatorio.html">Relatórios</a>
+            </nav>
+
+            <section class="cabecalho-presencas">
+                <span class="etiqueta">PRESENÇAS</span>
+                <h2>Registo de presenças</h2>
+                <p>Selecione a disciplina, a data, o trimestre e o período para marcar V (Presente) ou F (Falta).</p>
+            </section>
+
+            <section class="config-presencas">
+                <div class="campo">
+                    <label for="turma">Disciplina</label>
+                    <select id="turma">
+                        <option value="">Selecionar disciplina</option>
+                        <option>Língua Portuguesa</option>
+                        <option>Matemática</option>
+                        <option>Estudo do Meio</option>
+                        <option>Expressões</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="trimestre">Trimestre</label>
+                    <select id="trimestre">
+                        <option value="">Selecionar trimestre</option>
+                        <option>1.º Trimestre</option>
+                        <option>2.º Trimestre</option>
+                        <option>3.º Trimestre</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="data">Data</label>
+                    <input type="date" id="data">
+                </div>
+
+                <div class="campo">
+                    <label for="periodo">Período</label>
+                    <select id="periodo">
+                        <option value="">Selecionar período</option>
+                        <option>1.º Período</option>
+                        <option>2.º Período</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="lista-presencas">
+                <div class="titulo-lista">
+                    <div>
+                        <h3>Alunos da disciplina</h3>
+                        <p>Marque V ou F para cada aluno.</p>
+                    </div>
+                    <div class="contador-alunos">
+                        <span>Alunos</span>
+                        <strong>00</strong>
+                    </div>
+                </div>
+
+                <div class="linha-cabecalho">
+                    <span>N.º</span>
+                    <span>Aluno</span>
+                    <span>Marcar</span>
+                </div>
+
+                <div class="resumo-presencas">
+                    <div class="resumo-item">
+                        <span>Presentes</span>
+                        <strong>00</strong>
+                    </div>
+                    <div class="resumo-item">
+                        <span>Faltas</span>
+                        <strong>00</strong>
+                    </div>
+                    <div class="resumo-item">
+                        <span>Marcados</span>
+                        <strong>00</strong>
+                    </div>
+                </div>
+
+                <button type="button" class="guardar-presencas">Guardar presenças</button>
+            </section>
+        </main>
+
+        <footer>
+            SMART STUDENT · Ensino primário
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

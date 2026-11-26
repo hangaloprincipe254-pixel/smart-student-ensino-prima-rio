@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART STUDENT | Disciplinas</title>
+        <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#76618F">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="topo">
+            <div class="logo">S</div>
+            <div class="marca">
+                <h1>SMART STUDENT</h1>
+                <p>Ensino primário · Gestão escolar</p>
+            </div>
+        </header>
+
+        <main class="pagina-turmas">
+            <nav class="navegacao-paginas">
+                <a href="painel.html">Painel</a>
+                <a href="presencas.html">Presenças</a>
+                <a href="disciplinas.html" class="link-ativo">Disciplinas</a>
+                <a href="relatorio.html">Relatórios</a>
+            </nav>
+
+            <section class="cabecalho-turmas">
+                <span class="etiqueta">DISCIPLINAS</span>
+                <h2>Disciplinas e alunos</h2>
+                <p>Cadastre alunos numa disciplina, filtre por matéria ou dê 2 cliques no nome para remover.</p>
+            </section>
+
+            <section class="secao-turmas">
+                <div class="titulo-secao">
+                    <div>
+                        <h3>Novo aluno</h3>
+                        <p>Preencha os campos para adicionar um aluno à disciplina selecionada.</p>
+                    </div>
+                </div>
+
+                <div class="formulario-aluno">
+                    <div class="campos-aluno">
+                        <div class="campo-aluno">
+                            <label for="nome-aluno">Nome completo</label>
+                            <input type="text" id="nome-aluno" placeholder="Nome do aluno">
+                        </div>
+
+                        <div class="campo-aluno">
+                            <label for="numero-aluno">Número</label>
+                            <input type="text" id="numero-aluno" placeholder="Ex.: 01">
+                        </div>
+
+                        <div class="campo-aluno">
+                            <label for="turma-aluno">Disciplina</label>
+                            <select id="turma-aluno">
+                                <option value="">Escolher disciplina</option>
+                                <option>Língua Portuguesa</option>
+                                <option>Matemática</option>
+                                <option>Estudo do Meio</option>
+                                <option>Expressões</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="button" class="botao-cadastrar-aluno">+ Cadastrar aluno</button>
+                </div>
+
+                <div class="turmas-grid">
+                    <a href="#alunos" class="turma-card turma-electronica" data-disciplina="Língua Portuguesa">
+                        <div class="turma-icone">P</div>
+                        <div class="turma-texto">
+                            <h4>Língua Portuguesa</h4>
+                            <p>Filtrar alunos</p>
+                        </div>
+                        <span class="turma-seta">→</span>
+                    </a>
+
+                    <a href="#alunos" class="turma-card turma-informatica" data-disciplina="Matemática">
+                        <div class="turma-icone">M</div>
+                        <div class="turma-texto">
+                            <h4>Matemática</h4>
+                            <p>Filtrar alunos</p>
+                        </div>
+                        <span class="turma-seta">→</span>
+                    </a>
+
+                    <a href="#alunos" class="turma-card turma-construcao" data-disciplina="Estudo do Meio">
+                        <div class="turma-icone">E</div>
+                        <div class="turma-texto">
+                            <h4>Estudo do Meio</h4>
+                            <p>Filtrar alunos</p>
+                        </div>
+                        <span class="turma-seta">→</span>
+                    </a>
+
+                    <a href="#alunos" class="turma-card turma-mecanica" data-disciplina="Expressões">
+                        <div class="turma-icone">X</div>
+                        <div class="turma-texto">
+                            <h4>Expressões</h4>
+                            <p>Filtrar alunos</p>
+                        </div>
+                        <span class="turma-seta">→</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="alunos-secao" id="alunos">
+                <div class="titulo-secao">
+                    <div>
+                        <h3>Lista de alunos</h3>
+                        <p>Dê 2 cliques no nome do aluno para remover.</p>
+                    </div>
+                </div>
+
+                <div class="pesquisa-alunos">
+                    <input type="search" id="pesquisar-aluno" placeholder="Pesquisar por nome ou número...">
+                    <select id="filtro-turma">
+                        <option value="">Todas as disciplinas</option>
+                        <option>Língua Portuguesa</option>
+                        <option>Matemática</option>
+                        <option>Estudo do Meio</option>
+                        <option>Expressões</option>
+                    </select>
+                </div>
+
+                <div class="lista-alunos">
+                    <div class="lista-alunos-cabecalho">
+                        <span>N.º</span>
+                        <span>Nome</span>
+                        <span>Disciplina</span>
+                    </div>
+                </div>
+
+                <button type="button" class="adicionar-aluno">+ Ir para o cadastro</button>
+            </section>
+        </main>
+
+        <footer>
+            SMART STUDENT · Ensino primário
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
